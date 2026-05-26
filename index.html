@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>NOIR — Moda Premium</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">N<span>OI</span>R</a>
+    <ul class="nav-links">
+      <li><a href="#camisetas">Camisetas</a></li>
+      <li><a href="#moletons">Moletons</a></li>
+      <li><a href="#calcas">Calças</a></li>
+      <li><a href="#tenis">Tênis & Sapatos</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="cart-btn" id="cartOpenBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <path d="M16 10a4 4 0 01-8 0" />
+        </svg>
+        Carrinho
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="menuBtn"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mm-close" id="mmClose">✕</button>
+    <a class="mm-link" href="#camisetas">Camisetas</a>
+    <a class="mm-link" href="#moletons">Moletons</a>
+    <a class="mm-link" href="#calcas">Calças</a>
+    <a class="mm-link" href="#tenis">Tênis & Sapatos</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"><img
+        src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&q=80&auto=format&fit=crop" alt=""></div>
+    <div class="hero-content">
+      <div class="hero-tag">Coleção 2025</div>
+      <h1>Estilo que <em>define você</em></h1>
+      <p>Peças premium com design contemporâneo. Qualidade que você sente, estilo que todos notam.</p>
+      <div class="hero-btns">
+        <a href="#camisetas" class="btn-gold">Ver coleção</a>
+        <a href="#tenis" class="btn-outline-gold">Tênis & Sapatos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track" id="mq"></div>
+  </div>
+
+  <!-- PRODUCT SECTIONS (built by JS) -->
+  <div id="shopContent"></div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="fl-logo">N<span>OI</span>R</div>
+        <p class="fl-p">Moda premium para quem sabe o que quer. Qualidade, estilo e entrega em todo o Brasil.</p>
+      </div>
+      <div>
+        <div class="fc-h">Categorias</div>
+        <ul class="fc-ul">
+          <li><a href="#camisetas">Camisetas</a></li>
+          <li><a href="#moletons">Moletons</a></li>
+          <li><a href="#calcas">Calças</a></li>
+          <li><a href="#tenis">Tênis & Sapatos</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="fc-h">Informações</div>
+        <ul class="fc-ul">
+          <li><a href="#">Trocas e devoluções</a></li>
+          <li><a href="#">Guia de tamanhos</a></li>
+          <li><a href="#">Rastrear pedido</a></li>
+          <li><a href="#">Fale conosco</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 NOIR — Todos os direitos reservados</p>
+      <p style="color:rgba(255,255,255,.15)">Moda Premium</p>
+    </div>
+  </footer>
+
+  <!-- FLOATS -->
+  <div class="floats">
+    <a href="https://wa.me/5511992345678" target="_blank" class="fb fb-wa" title="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="white">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12 12 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.004 2C6.48 2 2 6.48 2 12.004c0 1.85.504 3.585 1.376 5.073L2 22l5.044-1.322A9.958 9.958 0 0012.004 22C17.52 22 22 17.52 22 12.004S17.52 2 12.004 2z" />
+      </svg>
+    </a>
+    <a href="https://instagram.com/noiroficial" target="_blank" class="fb fb-ig" title="Instagram">
+      <svg viewBox="0 0 24 24" fill="white">
+        <path
+          d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+      </svg>
+    </a>
+  </div>
+
+  <!-- QUICK-BUY OVERLAY + MODAL -->
+  <div class="overlay" id="modalOverlay"></div>
+  <div class="modal" id="quickModal">
+    <div class="modal-handle"></div>
+    <div class="modal-inner">
+      <div class="modal-img-col">
+        <img class="modal-img-main" id="modalImg" src="" alt="">
+        <button class="modal-close" id="modalClose">✕</button>
+      </div>
+      <div class="modal-info-col">
+        <div class="modal-name" id="modalName"></div>
+        <div class="modal-price" id="modalPrice"></div>
+        <div class="opt-label">Cor: <strong id="colorLabel">—</strong></div>
+        <div class="color-opts" id="modalColors"></div>
+        <div class="opt-label">Tamanho: <strong id="sizeLabel">—</strong></div>
+        <div class="size-opts" id="modalSizes"></div>
+        <button class="modal-add-btn" id="modalAddBtn">Adicionar ao carrinho</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-head">
+      <h3>Meu carrinho</h3>
+      <button class="cart-close-btn" id="cartCloseBtn">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span class="ct-label">Total</span>
+        <span class="ct-val" id="cartTotal">R$ 0,00</span>
+      </div>
+      <button class="btn-checkout" id="checkoutBtn">Finalizar compra</button>
+      <button class="btn-clear" id="clearCartBtn">Limpar carrinho</button>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="checkout-modal" id="checkoutModal">
+    <div class="checkout-box">
+      <div class="co-head">
+        <div class="co-title">Finalizar pedido</div>
+        <div class="co-sub">Revise seu pedido e preencha seus dados</div>
+        <button class="co-close" id="coClose">✕</button>
+      </div>
+      <div class="co-body">
+        <div class="co-section-label">Resumo do pedido</div>
+        <div class="co-items" id="coItems"></div>
+        <div class="co-divider"></div>
+        <div class="co-section-label">Seus dados</div>
+        <div class="co-field"><label>Nome completo</label><input type="text" id="coNome" placeholder="Seu nome"></div>
+        <div class="co-field"><label>WhatsApp</label><input type="tel" id="coTel" placeholder="(11) 99999-9999"></div>
+        <div class="co-field"><label>Endereço de entrega</label><textarea id="coEnd"
+            placeholder="Rua, número, bairro, cidade, CEP"></textarea></div>
+        <div class="co-divider"></div>
+        <div class="co-total-row">
+          <span class="co-total-lbl">Total do pedido</span>
+          <span class="co-total-val" id="coTotal">R$ 0,00</span>
+        </div>
+        <button class="btn-wa" id="sendWaBtn">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12 12 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.004 2C6.48 2 2 6.48 2 12.004c0 1.85.504 3.585 1.376 5.073L2 22l5.044-1.322A9.958 9.958 0 0012.004 22C17.52 22 22 17.52 22 12.004S17.52 2 12.004 2z" />
+          </svg>
+          Enviar pedido pelo WhatsApp
+        </button>
+        <div class="co-notice">Após enviar, nossa equipe confirmará seu pedido e enviará as informações de pagamento.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
